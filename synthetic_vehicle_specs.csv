@@ -1,0 +1,4 @@
+name,engines_per_unit,tires_per_unit,labor_per_unit,cost_per_unit
+Sedan,1,4,79,84722
+SUV,1,8,12,81960
+Truck,1,8,13,598795
